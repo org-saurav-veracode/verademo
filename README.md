@@ -25,6 +25,8 @@ Blab-a-Gag is a fairly simple forum type application which allows:
 
 If you don't already have Docker this is a prerequisite.
 
+You can run locally
+
 ```
 docker run --rm -it -p 127.0.0.1:8080:8080 veracode/vulnerable-verademo-java
 ```
